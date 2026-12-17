@@ -1,52 +1,57 @@
 # Hi, I'm Gourav Malviya 👋
 
-Full-stack developer building microservices, transactional backends, and AI-powered products with **Go**, **Node.js**, and **Next.js**[span_0](start_span)[span_0](end_span). Based in India and open to relocating[span_1](start_span)[span_1](end_span).
+Full-stack developer building microservices, high-performance REST APIs, and AI-powered products with **Go**, **Node.js**, and **Next.js**.
 
-[![Email](https://img.shields.io/badge/Email-developergourav99%40gmail.com-D14836?style=flat&logo=gmail&logoColor=white)](mailto:developergourav99@gmail.com)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Gourav%20Malviya-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://linkedin.com/in/gouravmalviya)
-[![GitHub](https://img.shields.io/badge/GitHub-gouravmalviya445-181717?style=flat&logo=github&logoColor=white)](https://github.com/gouravmalviya445)
+📍 Based in India · Open to relocating
 
----
-
-### About Me
-- 🎓 **Education:** BCA Graduate (2023–2026), Modi Institute of Management & Technology[span_2](start_span)[span_2](end_span)
-- ⚙️ **Focus:** Designing race-condition-safe transactional workflows, secure auth pipelines, and containerized microservices[span_3](start_span)[span_3](end_span)
-- 🌱 **Currently Exploring:** Production RAG architectures, vector search, and autonomous AI agents[span_4](start_span)[span_4](end_span)
-- 🎯 **Open To:** SDE-1, Backend (Go/Node.js), and Full-Stack (Next.js/React) roles[span_5](start_span)[span_5](end_span)
+📫 [developergourav99@gmail.com](mailto:developergourav99@gmail.com) · 💼 [LinkedIn](https://linkedin.com/in/gouravmalviya) · 🐙 [GitHub](https://github.com/gouravmalviya445)
 
 ---
 
-### Tech Stack
+## About Me
+
+- 🎓 BCA Graduate (2023 – 2026), Modi Institute of Management & Technology
+- 🔧 I design transactional workflows, secure auth pipelines, and production-grade backend services
+- 🐳 Focused on clean architecture and containerisation with Docker
+- 🌱 Currently exploring RAG systems and AI agents
+- 🎯 Looking for Junior Backend, Golang, Full-Stack, or React roles
+
+---
+
+## Tech Stack
 
 | Category | Technologies |
 | :--- | :--- |
-| **Languages** | Go, TypeScript, JavaScript, SQL, C/C++[span_6](start_span)[span_6](end_span) |
-| **Backend** | Go, Node.js, Express.js, REST APIs, Microservices, WebSockets[span_7](start_span)[span_7](end_span) |
-| **Frontend** | Next.js, React.js, Tailwind CSS, HTML5, CSS3[span_8](start_span)[span_8](end_span) |
-| **Databases & Caching** | PostgreSQL (`pgvector`), MongoDB, Redis, BullMQ[span_9](start_span)[span_9](end_span) |
-| **Auth & Security** | JWT, OAuth 2.0, RBAC, Rate Limiting[span_10](start_span)[span_10](end_span) |
-| **DevOps & Tooling** | Docker, Git, GitHub, Bun, Postman[span_11](start_span)[span_11](end_span) |
+| **Languages** | Go, JavaScript, TypeScript, C/C++, SQL |
+| **Frontend** | React.js, Next.js, Tailwind CSS, HTML, CSS |
+| **Backend** | Go, Node.js, Express.js, REST APIs, Microservices |
+| **Databases** | MongoDB, PostgreSQL |
+| **Tools** | Docker, Git, GitHub, Postman, Bun |
+| **Auth & Security** | JWT, OAuth, RBAC |
 
 ---
 
-### Featured Projects
+## Featured Projects
 
-#### 🎟️ [Event Management System](https://github.com/gouravmalviya445)
-`Go` · `Node.js` · `Next.js` · `MongoDB` · `Razorpay`[span_12](start_span)[span_12](end_span)
-- Polyglot microservices booking platform pairing a Node.js auth/gateway service with a Go payments service[span_13](start_span)[span_13](end_span).
-- Implemented atomic seat holds using MongoDB transactions, webhook-driven Razorpay refunds, and load-tested the system at **500+ concurrent users**[span_14](start_span)[span_14](end_span).
+### 🎟️ Event Management System
+`Go` `Node.js` `Next.js` `MongoDB` `Razorpay`
 
-#### 🎬 [VidChat — Multimodal RAG Platform](https://github.com/gouravmalviya445)
-`PostgreSQL (pgvector)` · `Express.js` · `React` · `Node.js` · `Redis` · `BullMQ` · `Docker` · `Vercel AI SDK`[span_15](start_span)[span_15](end_span)
-- End-to-end video Q&A engine supporting both direct file uploads and YouTube URLs[span_16](start_span)[span_16](end_span).
-- Asynchronous background ingestion with Redis/BullMQ and `pgvector` similarity search to deliver timestamp-accurate answers[span_17](start_span)[span_17](end_span).
+Microservices-based event booking platform with a Node.js auth service and a Go payments service. Features seat holds and Razorpay refunds. Load-tested at **500+ concurrent users**.
 
-#### 🤖 [Open-Bot — Codebase AI Agent](https://github.com/gouravmalviya445)
-`Node.js` · `Vercel AI SDK` · `Clack` · `Telegraf`[span_18](start_span)[span_18](end_span)
-- Multi-interface coding agent accessible via an interactive terminal UI or remotely through Telegram[span_19](start_span)[span_19](end_span).
-- Built with a human-in-the-loop safety model where every proposed file modification is staged as a diff for explicit approval before execution[span_20](start_span)[span_20](end_span).
+### 🎬 VidChat
+`PERN` `Redis` `BullMQ` `Docker` `Vercel AI SDK`
+
+Multimodal RAG platform for video Q&A. Ask questions about uploaded or YouTube videos and get timestamp-aware answers, backed by pgvector search.
+
+### 🤖 Open-Bot
+`Node.js` `Vercel AI SDK` `Clack` `Telegraf`
+
+AI agent for codebases, usable from a terminal UI or Telegram. Every change is staged as a diff and approved before it runs.
 
 ---
 
-### Let's Connect
-Reach out directly at **[developergourav99@gmail.com](mailto:developergourav99@gmail.com)** or message me on [LinkedIn](https://linkedin.com/in/gouravmalviya) to discuss backend or full-stack opportunities[span_21](start_span)[span_21](end_span).
+## Let's Connect
+
+I'm open to **Junior Backend, Golang, Full-Stack, and React** roles.
+
+The best way to reach me is by email: **[developergourav99@gmail.com](mailto:developergourav99@gmail.com)**
